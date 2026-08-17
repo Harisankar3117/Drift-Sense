@@ -1,0 +1,29 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+venv/
+.venv/
+env/
+.python*/
+
+# Installers and Executables
+*.exe
+*.zip
+get-pip.py
+
+# Generated Data & Outputs
+data/
+sample_dataset/
+sample_output/
+eval_results.csv
+*.png
+*.csv
+
+# IDE / Editor settings
+.vscode/
+.idea/
+.DS_Store
